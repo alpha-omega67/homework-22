@@ -21,4 +21,22 @@ console.log(btn[1]);
 
 console.log(items[3]);
 
+// Задание 2
+
 h1.textContent = "Личный кабинет";
+
+// Задание 3
+
+const h2 = document.querySelector("h2");
+h2.textContent = user.name;
+
+const p = document.querySelectorAll("p");
+
+const age = profile.querySelector(".age");
+age.textContent = `Возраст: ${user.age} лет`;
+
+const city = profile.querySelector(".city");
+city.textContent = `Город: ${user.city}`;
+
+const proff = profile.querySelector(".profession");
+proff.textContent = `Профессия: ${user.profession}`;
