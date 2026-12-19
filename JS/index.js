@@ -40,3 +40,11 @@ city.textContent = `Город: ${user.city}`;
 
 const proff = profile.querySelector(".profession");
 proff.textContent = `Профессия: ${user.profession}`;
+
+// Задание 4
+
+items.forEach((item, index) => {
+  item.textContent = technologies[index];
+});
+
+// Задание 5
