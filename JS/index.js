@@ -48,3 +48,25 @@ items.forEach((item, index) => {
 });
 
 // Задание 5
+items.forEach((item) => {
+  const par = document.createElement("p");
+  par.textContent = item.textContent;
+  item.replaceWith(par);
+});
+
+// Задание 6
+
+const nameInput = document.querySelector(".nameInput");
+const atribute = nameInput.getAttribute("placeholder");
+console.log(atribute);
+nameInput.setAttribute("placeholder", "Введите ваше полное имя");
+
+nameInput.setAttribute("value", "Артём");
+
+const emailInput = document.querySelector(".emailInput");
+const atribute2 = emailInput.getAttribute("placeholder");
+emailInput.setAttribute("placeholder", "Введите ваш email");
+
+emailInput.setAttribute("type", "email");
+
+emailInput.removeAttribute("placeholder");
